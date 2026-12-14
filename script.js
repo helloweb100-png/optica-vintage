@@ -3,7 +3,7 @@
    ========================================================================== */
 
 /* Número de WhatsApp del negocio (única constante). Si queda vacía, los botones de WhatsApp se ocultan. */
-const WHATSAPP_NUMBER = "528180239366";
+const WHATSAPP_NUMBER = "528119287586";
 
 (function () {
   "use strict";
